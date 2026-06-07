@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>English Jhanala</title>
+    <link rel="shortcut icon" href="./assets/logo.png" type="image/x-icon" />
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;600;700&family=Manrope:wght@400;700;800&display=swap" rel="stylesheet">
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <style>
+        body {
+            font-family: 'Manrope', sans-serif;
+        }
+        .font-bangla {
+            font-family: 'Hind Siliguri', sans-serif;
+        }
+        /* Custom background dots matching the screenshot pattern placement */
+        .avatar-bg-dots {
+            background-image: radial-gradient(#bae6fd 25%, transparent 25%);
+            background-size: 24px 24px;
+        }
+    </style>
+</head>
+<body class="bg-white text-gray-800">
+
+    <header class="bg-sky-50/40 border-b border-gray-100 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 py-3 flex justify-between items-center">
+            <a href="" class="flex items-center gap-1">
+                <span class="text-xl font-bold text-slate-800">English</span>
+                <div class="grid grid-cols-2 gap-0.5 w-5 h-5 mx-1">
+                    <div class="bg-sky-400 rounded-sm"></div>
+                    <div class="bg-sky-500 rounded-sm"></div>
+                    <div class="bg-sky-600 rounded-sm"></div>
+                    <div class="bg-sky-400 rounded-sm"></div>
+                </div>
+                <span class="font-bangla text-xl font-semibold text-slate-800">জানালা</span>
+            </a>
+            
+            <div class="flex items-center gap-4">
+                <a href="#faq" class="px-4 py-1.5 border border-indigo-600 text-indigo-600 rounded text-sm font-medium hover:bg-indigo-50 transition flex items-center gap-1.5">
+                    <i class="fa-solid fa-circle-question"></i> FAQ
+                </a>
+                <a href="#vocabulary" class="px-4 py-1.5 border border-indigo-600 text-indigo-600 rounded text-sm font-medium hover:bg-indigo-50 transition flex items-center gap-1.5">
+                    <i class="fa-solid fa-book-open"></i> Learn
+                </a>
+                <a href="#" class="px-4 py-1.5 border border-indigo-600 text-indigo-600 rounded text-sm font-medium hover:bg-indigo-50 transition flex items-center gap-1.5">
+                    <i class="fa-solid fa-arrow-right-from-bracket"></i> Logout
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-7xl mx-auto px-4 py-16 flex flex-col-reverse md:flex-row items-center justify-between gap-12">
+        <div class="flex-1 max-w-xl text-center md:text-left">
+            <h1 class="text-4xl md:text-5xl font-extrabold mb-6 text-slate-900">
+                <span class="text-sky-400">English</span> is Easy!!
+            </h1>
+            <p class="font-bangla text-gray-600 leading-relaxed text-base mb-8">
+                আজ থেকেই আপনার ভাষা শেখার যাত্রা শুরু করুন। আপনি যদি নতুন হন অথবা আপনার দক্ষতা বাড়াতে চান, আমাদের Interactive Lessons আপনাকে নিয়ে যাবে অন্য একটি Level এ
+            </p>
+            
+            <form class="space-y-3 max-w-sm mx-auto md:mx-0" onsubmit="event.preventDefault();">
+                <input type="text" placeholder="Enter Your Name" class="w-full px-4 py-2 border border-gray-200 rounded text-sm placeholder-gray-400 focus:outline-none focus:border-indigo-500" />
+                <input type="password" placeholder="••••••" class="w-full px-4 py-2 border border-gray-200 rounded text-sm placeholder-gray-400 focus:outline-none focus:border-indigo-500" />
+                <button type="submit" class="bg-indigo-700 hover:bg-indigo-800 text-white px-5 py-2 rounded text-sm font-semibold transition block">
+                    Get Started
+                </button>
+            </form>
+        </div>
+
+       <div class="flex-1 flex justify-center relative">
+    <div class="relative w-80 h-80 rounded-full overflow-hidden">
+        <img src="./assets/hero-student.png" alt="Student Profile Avatar" class="w-full h-full object-cover object-center" />
+    </div>
+</div>
+        </div>
+    </main>
+
+    <section id="vocabulary" class="bg-gray-50/50 py-16 border-t border-gray-100">
+        <div class="max-w-6xl mx-auto px-4">
+            <h2 class="text-3xl font-extrabold text-center mb-6">
+                <span class="text-sky-400">Let's</span> Learn Vocabularies
+            </h2>
+
+            <div id="level-container" class="flex flex-wrap gap-2 justify-center mb-10">
+                </div>
+
+            <div id="word-container" class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                </div>
+        </div>
+    </section>
+
+    <section id="faq" class="max-w-4xl mx-auto px-4 py-16">
+        <h2 class="text-3xl font-extrabold text-center mb-10 text-slate-950">
+            <span class="text-sky-400">Frequently</span> Asked Questions
+        </h2>
+
+        <div class="space-y-3" id="faq-container">
+            </div>
+    </section>
+
+    <footer class="bg-sky-50/40 border-t border-sky-100 py-12">
+        <div class="max-w-7xl mx-auto px-4 flex flex-col md:flex-row justify-between items-start md:items-center gap-8">
+            <div>
+                <div class="flex items-center gap-1 mb-2">
+                    <span class="text-lg font-bold text-slate-800">English</span>
+                    <div class="grid grid-cols-2 gap-0.5 w-4 h-4 mx-0.5">
+                        <div class="bg-sky-400 rounded-xs"></div>
+                        <div class="bg-sky-500 rounded-xs"></div>
+                        <div class="bg-sky-600 rounded-xs"></div>
+                        <div class="bg-sky-400 rounded-xs"></div>
+                    </div>
+                    <span class="font-bangla text-lg font-semibold text-slate-800">জানালা</span>
+                </div>
+                <p class="font-bangla text-indigo-600 text-sm font-semibold mb-1">ইংরেজি শিখুন সহজে</p>
+                <p class="text-xs text-gray-400 font-medium">Providing ED-Tech Applications since 2025</p>
+            </div>
+            
+            <div>
+                <p class="text-xs font-bold text-gray-500 tracking-wider mb-3 md:text-right">FOLLOW US</p>
+                <div class="flex gap-4 text-slate-700 text-xl">
+                    <a href="#" class="hover:text-indigo-600 transition"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="#" class="hover:text-indigo-600 transition"><i class="fa-brands fa-youtube"></i></a>
+                    <a href="#" class="hover:text-indigo-600 transition"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" class="hover:text-indigo-600 transition"><i class="fa-brands fa-github"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const vocabularyData = {
+            1: [
+                { word: "Eager", translation: "আগ্রহী", pronunciation: "ইগার" },
+                { word: "Hesitate", translation: "দ্বিধা করা", pronunciation: "হেজিটেট" },
+                { word: "Linger", translation: "থেমে থাকা / বিলম্ব করা", pronunciation: "লিঙ্গার" },
+                { word: "Nourish", translation: "পুষ্টি যোগানো", pronunciation: "নরিশ" },
+                { word: "Reluctant", translation: "অনিচ্ছুক", pronunciation: "রিল্যাকট্যান্ট" },
+                { word: "Vague", translation: "অস্পষ্ট", pronunciation: "ভেইগ" }
+            ],
+            2: [
+                { word: "Eager", translation: "আগ্রহী", pronunciation: "ইগার" },
+                { word: "Hesitate", translation: "দ্বিধা করা", pronunciation: "হেজিটেট" },
+                { word: "Linger", translation: "থেমে থাকা / বিলম্ব করা", pronunciation: "লিঙ্গার" },
+                { word: "Nourish", translation: "পুষ্টি যোগানো", pronunciation: "নরিশ" },
+                { word: "Reluctant", translation: "অনিচ্ছুক", pronunciation: "রিল্যাকট্যান্ট" },
+                { word: "Vague", translation: "অস্পষ্ট", pronunciation: "ভেইগ" }
+            ]
+        };
+
+        const faqData = [
+            { q: "1. How can I start learning English on this website?", a: "You can start by exploring our beginner lessons, interactive exercises, and quizzes. We also offer structured courses to guide you step by step." },
+            { q: "2. Is this website free to use?", a: "Yes, our core interactive flashcards and essential lesson tiers are completely free to use." },
+            { q: "3. Do I need to create an account?", a: "While browsing basic content doesn't require an account, tracking progress and marking your vocabulary requires logging in." },
+            { q: "4. How can I build my English vocabulary?", a: "Consistency is key. Utilize our vocabulary module regularly, review pronuncations, and take quizzes daily." },
+            { q: "5. Do you offer certificates for completed courses?", a: "Yes, verified certificates are issued upon achieving completion targets across our structural testing modules." }
+        ];
+
+        document.addEventListener("DOMContentLoaded", () => {
+            renderLessonTabs();
+            renderVocabularyCards(2); 
+            renderFAQAccordion();
+        });
+
+        function renderLessonTabs() {
+            const container = document.getElementById("level-container");
+            container.innerHTML = "";
+            
+            for (let i = 1; i <= 7; i++) {
+                const btn = document.createElement("button");
+                btn.className = `px-4 py-1.5 border text-xs font-semibold rounded transition cursor-pointer ${
+                    i === 2 
+                    ? "bg-indigo-700 border-indigo-700 text-white shadow-xs" 
+                    : "bg-white border-indigo-200 text-indigo-600 hover:bg-indigo-50"
+                }`;
+                btn.innerHTML = `<i class="fa-solid fa-book-open mr-1 text-[10px]"></i> Lesson - ${i}`;
+                
+                btn.onclick = () => {
+                    document.querySelectorAll("#level-container button").forEach(b => {
+                        b.className = "px-4 py-1.5 border text-xs font-semibold rounded bg-white border-indigo-200 text-indigo-600 hover:bg-indigo-50 transition cursor-pointer";
+                    });
+                    btn.className = "px-4 py-1.5 border text-xs font-semibold rounded bg-indigo-700 border-indigo-700 text-white shadow-xs transition cursor-pointer";
+                    renderVocabularyCards(i);
+                };
+                container.appendChild(btn);
+            }
+        }
+
+        function renderVocabularyCards(lessonId) {
+            const container = document.getElementById("word-container");
+            container.innerHTML = "";
+            const items = vocabularyData[lessonId] || vocabularyData[1];
+
+            items.forEach(item => {
+                const card = document.createElement("div");
+                card.className = "bg-white border border-gray-100 rounded-xl p-8 flex flex-col justify-between items-center text-center shadow-xs relative min-h-[220px]";
+                
+                card.innerHTML = `
+                    <div class="w-full">
+                        <h3 class="text-2xl font-bold text-slate-800 mb-1">${item.word}</h3>
+                        <p class="text-xs text-gray-400 font-medium tracking-wide mb-4">Meaning /Pronounciation</p>
+                        <p class="font-bangla text-slate-700 font-medium text-lg">"${item.translation} / ${item.pronunciation}"</p>
+                    </div>
+                    
+                    <div class="w-full flex justify-between items-center mt-6 pt-2">
+                        <button class="w-8 h-8 rounded-md bg-sky-50 text-sky-600 flex items-center justify-center hover:bg-sky-100 transition cursor-pointer" title="Info">
+                            <i class="fa-solid fa-circle-info text-sm"></i>
+                        </button>
+                        <button onclick="speakWord('${item.word}')" class="w-8 h-8 rounded-md bg-sky-50 text-sky-600 flex items-center justify-center hover:bg-sky-100 transition cursor-pointer" title="Listen Audio">
+                            <i class="fa-solid fa-volume-high text-sm"></i>
+                        </button>
+                    </div>
+                `;
+                container.appendChild(card);
+            });
+        }
+
+        function speakWord(word) {
+            if ('speechSynthesis' in window) {
+                const utterance = new SpeechSynthesisUtterance(word);
+                utterance.lang = 'en-US';
+                window.speechSynthesis.speak(utterance);
+            }
+        }
+
+        function renderFAQAccordion() {
+            const container = document.getElementById("faq-container");
+            container.innerHTML = "";
+
+            faqData.forEach((faq, index) => {
+                const isOpen = index === 0; 
+                const itemWrapper = document.createElement("div");
+                itemWrapper.className = "bg-gray-50/70 border border-gray-100 rounded-md overflow-hidden";
+
+                itemWrapper.innerHTML = `
+                    <button class="w-full text-left px-5 py-4 font-semibold text-sm text-slate-800 flex justify-between items-center focus:outline-none cursor-pointer">
+                        <span>${faq.q}</span>
+                        <i class="fa-solid ${isOpen ? 'fa-minus' : 'fa-plus'} text-xs text-gray-500"></i>
+                    </button>
+                    <div class="faq-content transition-all duration-300 max-h-0 overflow-hidden bg-white ${isOpen ? 'border-t border-gray-100' : ''}" style="${isOpen ? 'max-height: 200px;' : ''}">
+                        <p class="p-5 text-sm text-gray-500 leading-relaxed">${faq.a}</p>
+                    </div>
+                `;
+
+                const btn = itemWrapper.querySelector("button");
+                const content = itemWrapper.querySelector(".faq-content");
+                const icon = itemWrapper.querySelector("i");
+
+                btn.onclick = () => {
+                    const isNowOpen = content.style.maxHeight && content.style.maxHeight !== "0px";
+                    
+                    document.querySelectorAll(".faq-content").forEach(el => {
+                        el.style.maxHeight = "0px";
+                        el.classList.remove("border-t", "border-gray-100");
+                    });
+                    document.querySelectorAll("#faq-container i").forEach(i => {
+                        i.classList.replace("fa-minus", "fa-plus");
+                    });
+
+                    if (!isNowOpen) {
+                        content.style.maxHeight = "200px";
+                        content.classList.add("border-t", "border-gray-100");
+                        icon.classList.replace("fa-plus", "fa-minus");
+                    }
+                };
+
+                container.appendChild(itemWrapper);
+            });
+        }
+    </script>
+</body>
+</html>
